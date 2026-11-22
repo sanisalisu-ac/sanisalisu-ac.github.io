@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-11-22",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -672,7 +672,7 @@
       "id": "yao2026convergenceresultsofprox",
       "code": "https://github.com/sanisalisu-ac/MATLAB-CODE-Proximal-Type-Algorithm-With-Reflection",
       "openalex_citations": 3,
-      "citations": 2,
+      "citations": 3,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:iH-uZ7U-co4C"
     },
     {
@@ -1264,7 +1264,7 @@
       "source": "cv",
       "id": "salisu2024goldenratiomethodforsolv",
       "openalex_citations": 6,
-      "citations": 5,
+      "citations": 6,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:4DMP91E08xMC"
     },
     {
@@ -1584,8 +1584,8 @@
       "series": null,
       "source": "cv",
       "id": "khammahawong2024modifiedhalpernandviscos",
-      "openalex_citations": 8,
-      "citations": 6,
+      "openalex_citations": 9,
+      "citations": 7,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:_kc_bZDykSQC"
     },
     {
@@ -2138,7 +2138,7 @@
       "source": "cv",
       "id": "yahaya2022anewgeneralizedquasinewt",
       "openalex_citations": 26,
-      "citations": 24,
+      "citations": 25,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:_FxGoFyzp5QC"
     },
     {
