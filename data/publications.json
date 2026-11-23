@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-23",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -2137,7 +2137,7 @@
       "series": null,
       "source": "cv",
       "id": "yahaya2022anewgeneralizedquasinewt",
-      "openalex_citations": 26,
+      "openalex_citations": 27,
       "citations": 25,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:_FxGoFyzp5QC"
     },
