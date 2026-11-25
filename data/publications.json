@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -542,7 +542,7 @@
       "series": null,
       "source": "cv",
       "id": "khammahawong2026fixedpointsofenrichedmap",
-      "openalex_citations": 1,
+      "openalex_citations": 2,
       "citations": 0,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:BqipwSGYUEgC"
     },
@@ -1457,7 +1457,7 @@
       "series": null,
       "source": "cv",
       "id": "salisu2024enrichedasymptoticallyno",
-      "openalex_citations": 8,
+      "openalex_citations": 6,
       "citations": 7,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:M3ejUd6NZC8C"
     },
@@ -1521,7 +1521,7 @@
       "series": null,
       "source": "cv",
       "id": "yahaya2024spectrallikeconjugategra",
-      "openalex_citations": 11,
+      "openalex_citations": 12,
       "citations": 12,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:mVmsd5A6BfQC"
     },
@@ -1584,7 +1584,7 @@
       "series": null,
       "source": "cv",
       "id": "khammahawong2024modifiedhalpernandviscos",
-      "openalex_citations": 9,
+      "openalex_citations": 8,
       "citations": 7,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:_kc_bZDykSQC"
     },
@@ -1616,7 +1616,7 @@
       "series": null,
       "source": "cv",
       "id": "yahaya2024ontheclassofweiyaoliucon",
-      "openalex_citations": 7,
+      "openalex_citations": 8,
       "citations": 10,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:QIV2ME_5wuYC"
     },
@@ -1712,7 +1712,7 @@
       "series": null,
       "source": "cv",
       "id": "salisu2023onfixedpointsofenrichedc",
-      "openalex_citations": 22,
+      "openalex_citations": 23,
       "citations": 27,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:ufrVoPGSRksC"
     },
@@ -1745,7 +1745,7 @@
       "series": null,
       "source": "cv",
       "id": "salisu2023convergencetheoremsforfi",
-      "openalex_citations": 16
+      "openalex_citations": 17
     },
     {
       "title": "Approximating fixed points of demicontractive mappings in metric spaces by geodesic averaged perturbation techniques",
@@ -1845,7 +1845,7 @@
       "series": null,
       "source": "cv",
       "id": "awwal2023generalizedrmilconjugate",
-      "openalex_citations": 21,
+      "openalex_citations": 23,
       "citations": 26,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:3fE2CSJIrl8C"
     },
@@ -1944,7 +1944,7 @@
       "series": null,
       "source": "cv",
       "id": "kratuloek2023iterativeapproximationof",
-      "openalex_citations": 7,
+      "openalex_citations": 6,
       "citations": 5,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:hqOjcs7Dif8C"
     },
@@ -2138,7 +2138,7 @@
       "source": "cv",
       "id": "yahaya2022anewgeneralizedquasinewt",
       "openalex_citations": 27,
-      "citations": 25,
+      "citations": 26,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:_FxGoFyzp5QC"
     },
     {
