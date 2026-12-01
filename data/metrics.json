@@ -1,6 +1,6 @@
 {
   "source": "Google Scholar",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "citations": 350,
   "h_index": 10,
   "i10_index": 12,
@@ -8,7 +8,7 @@
     "citations": 697,
     "h_index": 14,
     "i10_index": 22,
-    "updated": "2026-11-30"
+    "updated": "2026-12-01"
   },
   "note": "Scholar figures are refreshed daily by the update workflow; OpenAlex figures are always refreshed.",
   "scholar_method": "SerpApi"
