@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -640,7 +640,7 @@
       "source": "cv",
       "id": "wang2026amodifiedcontractiontype",
       "openalex_citations": 1,
-      "citations": 0,
+      "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:j3f4tGmQtD8C"
     },
     {
@@ -1681,7 +1681,7 @@
       "series": null,
       "source": "cv",
       "id": "mongkolkeha2024coupledbestproximitypoin",
-      "openalex_citations": 8,
+      "openalex_citations": 9,
       "citations": 7,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:9ZlFYXVOiuMC"
     },
