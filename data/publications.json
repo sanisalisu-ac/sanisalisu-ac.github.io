@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -639,7 +639,7 @@
       "series": null,
       "source": "cv",
       "id": "wang2026amodifiedcontractiontype",
-      "openalex_citations": 1,
+      "openalex_citations": 2,
       "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:j3f4tGmQtD8C"
     },
@@ -968,7 +968,7 @@
       "series": null,
       "source": "cv",
       "id": "salihu2025somenewthreetermconjugat",
-      "openalex_citations": 1,
+      "openalex_citations": 2,
       "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:TFP_iSt0sucC"
     },
@@ -2105,7 +2105,7 @@
       "id": "minjibir2022stronganddeltaconvergenc",
       "citations": 10,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:WF5omc3nYNoC",
-      "openalex_citations": 2
+      "openalex_citations": 3
     },
     {
       "title": "A new generalized quasi-Newton algorithm based on structured diagonal Hessian approximation for solving nonlinear least-squares problems with application to 3DOF planar robot arm manipulator",
