@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -575,7 +575,7 @@
       "series": null,
       "source": "cv",
       "id": "salihu2026onnewspectralconjugategr",
-      "openalex_citations": 2,
+      "openalex_citations": 3,
       "citations": 2,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:maZDTaKrznsC"
     },
@@ -866,7 +866,7 @@
       "series": "Lecture Notes in Computer Science",
       "source": "cv",
       "id": "salisu2025extragradientmethodformo",
-      "openalex_citations": 2,
+      "openalex_citations": 3,
       "series_volume": "14477",
       "publisher": "Springer, Cham",
       "series_year": 2025,
@@ -1263,7 +1263,7 @@
       "series": null,
       "source": "cv",
       "id": "salisu2024goldenratiomethodforsolv",
-      "openalex_citations": 6,
+      "openalex_citations": 7,
       "citations": 6,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:4DMP91E08xMC"
     },
