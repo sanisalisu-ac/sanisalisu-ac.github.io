@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -159,7 +159,7 @@
       "series": null,
       "source": "cv",
       "id": "peng2027adaptiveinertialrelaxedt",
-      "openalex_citations": 0,
+      "openalex_citations": 1,
       "citations": 0,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:2P1L_qKh6hAC"
     },
@@ -415,7 +415,7 @@
       "series": null,
       "source": "cv",
       "id": "jia2026atwoterminertialmethodfo",
-      "openalex_citations": 1,
+      "openalex_citations": 2,
       "citations": 0,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:ns9cj8rnVeAC"
     },
@@ -606,7 +606,7 @@
       "series": null,
       "source": "cv",
       "id": "yao2026solvingvariationalinequa",
-      "openalex_citations": 3,
+      "openalex_citations": 4,
       "citations": 3,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:blknAaTinKkC"
     },
@@ -671,7 +671,7 @@
       "source": "cv",
       "id": "yao2026convergenceresultsofprox",
       "code": "https://github.com/sanisalisu-ac/MATLAB-CODE-Proximal-Type-Algorithm-With-Reflection",
-      "openalex_citations": 3,
+      "openalex_citations": 4,
       "citations": 3,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:iH-uZ7U-co4C"
     },
@@ -767,7 +767,7 @@
       "series": null,
       "source": "cv",
       "id": "salisu2025optimizationofbloodsuppl",
-      "openalex_citations": 3,
+      "openalex_citations": 4,
       "citations": 4,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:hFOr9nPyWt4C"
     },
@@ -1068,7 +1068,7 @@
       "series": null,
       "source": "cv",
       "id": "worapitpong2025approximatingfixedpoints",
-      "openalex_citations": 2,
+      "openalex_citations": 3,
       "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:RHpTSmoSYBkC"
     },
@@ -1133,7 +1133,7 @@
       "series": null,
       "source": "cv",
       "id": "salihu2025somehybridriemannianconj",
-      "openalex_citations": 3,
+      "openalex_citations": 4,
       "citations": 2,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:HDshCWvjkbEC"
     },
