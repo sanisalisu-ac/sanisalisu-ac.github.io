@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -160,7 +160,7 @@
       "source": "cv",
       "id": "peng2027adaptiveinertialrelaxedt",
       "openalex_citations": 1,
-      "citations": 0,
+      "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:2P1L_qKh6hAC"
     },
     {
@@ -416,7 +416,7 @@
       "source": "cv",
       "id": "jia2026atwoterminertialmethodfo",
       "openalex_citations": 2,
-      "citations": 0,
+      "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:ns9cj8rnVeAC"
     },
     {
@@ -607,7 +607,7 @@
       "source": "cv",
       "id": "yao2026solvingvariationalinequa",
       "openalex_citations": 4,
-      "citations": 3,
+      "citations": 4,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:blknAaTinKkC"
     },
     {
@@ -672,7 +672,7 @@
       "id": "yao2026convergenceresultsofprox",
       "code": "https://github.com/sanisalisu-ac/MATLAB-CODE-Proximal-Type-Algorithm-With-Reflection",
       "openalex_citations": 4,
-      "citations": 3,
+      "citations": 4,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:iH-uZ7U-co4C"
     },
     {
@@ -768,7 +768,7 @@
       "source": "cv",
       "id": "salisu2025optimizationofbloodsuppl",
       "openalex_citations": 4,
-      "citations": 4,
+      "citations": 5,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:hFOr9nPyWt4C"
     },
     {
@@ -1648,7 +1648,7 @@
       "series": null,
       "source": "cv",
       "id": "inuwa2024equilibriumproblemsandpr",
-      "openalex_citations": 3,
+      "openalex_citations": 4,
       "citations": 6,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:YOwf2qJgpHMC"
     },
@@ -1776,7 +1776,7 @@
       "series": null,
       "source": "cv",
       "id": "salisu2023approximatingfixedpoints",
-      "openalex_citations": 10,
+      "openalex_citations": 11,
       "citations": 12,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:Zph67rFs4hoC"
     },
