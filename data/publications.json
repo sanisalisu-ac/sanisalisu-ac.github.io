@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "publications": [
     {
       "title": "Fixed point iterative techniques for solving nonlinear convex optimization problems",
@@ -127,7 +127,7 @@
       "source": "cv",
       "id": "peng2026ontheconvergenceofmodifi",
       "openalex_citations": 1,
-      "citations": 0,
+      "citations": 1,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:ldfaerwXgEUC"
     },
     {
@@ -1036,7 +1036,7 @@
       "source": "cv",
       "id": "yao2025newsplittingalgorithmwit",
       "openalex_citations": 2,
-      "citations": 1,
+      "citations": 2,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:e5wmG9Sq2KIC"
     },
     {
@@ -1101,7 +1101,7 @@
       "source": "cv",
       "id": "oyewole2025analysisoftsengalgorithm",
       "openalex_citations": 3,
-      "citations": 2,
+      "citations": 3,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:_Qo2XoVZTnwC"
     },
     {
@@ -1878,7 +1878,7 @@
       "source": "cv",
       "id": "sumalai2023aunifiedschemeforsolving",
       "openalex_citations": 9,
-      "citations": 9,
+      "citations": 10,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=stLnqjwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=stLnqjwAAAAJ:8k81kl-MbHgC"
     },
     {
